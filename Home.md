@@ -4,5 +4,5 @@ Welcome to the pdf-watermark wiki!
 
 สำหรับการแก้ License ของเว็บ http://www.syncfusion.com 
 - นั้นให้นำมาแก้ในส่วนของ [Application.Designer.vb](https://github.com/YuhanaDeki/pdf-watermark/blob/master/WaterMark/My%20Project/**Application.Designer.vb**)
-
+![License](https://serving.photos.photobox.com/53488476c6c0171b602118af27ff507ac4f1b39398919759e607f5ab38ac03b7b25335df.jpg)
 
